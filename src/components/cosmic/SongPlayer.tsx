@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Pause, Play } from "lucide-react";
-import song from "@/assets/song.mp3.asset.json";
+import song from "@/assets/so-high.mp3";
 
 const KEY = "cosmic-song-prefs";
 
@@ -46,7 +46,7 @@ export function SongPlayer() {
 
   return (
     <div className="glass fixed right-5 bottom-5 z-50 flex items-center gap-3 rounded-full px-3 py-2 text-silver/80">
-      <audio ref={audioRef} src={song.url} loop preload="none" />
+      <audio ref={audioRef} src={song} loop preload="none" />
       <button
         onClick={toggle}
         aria-label={playing ? "Pause our song" : "Play our song"}

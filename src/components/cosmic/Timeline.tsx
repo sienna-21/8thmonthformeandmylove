@@ -1,14 +1,15 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 import { SectionHeading } from "./SectionHeading";
-import m1 from "@/assets/memory-1.asset.json";
-import m2 from "@/assets/memory-2.asset.json";
-import m3 from "@/assets/memory-3.asset.json";
-import m4 from "@/assets/memory-4.asset.json";
-import m5 from "@/assets/memory-5.asset.json";
-import m6 from "@/assets/memory-6.asset.json";
-import m7 from "@/assets/memory-7.asset.json";
-import m8 from "@/assets/memory-8.asset.json";
+import m1 from "@/assets/m1.png";
+import m2 from "@/assets/m2.png";
+import m3 from "@/assets/m3.png";
+import m4 from "@/assets/m4.png";
+import m5 from "@/assets/m5.png";
+import m6 from "@/assets/m6.png";
+import m7 from "@/assets/m7.png";
+import m8 from "@/assets/m8.png";
+
 
 const MEMORIES = [m1, m2, m3, m4, m5, m6, m7, m8];
 
@@ -34,7 +35,7 @@ export function Timeline() {
           <motion.div style={{ x }} className="flex gap-8 px-[8vw] will-change-transform">
             {MEMORIES.map((m, i) => (
               <motion.article
-                key={m.url}
+                key={m}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -43,7 +44,7 @@ export function Timeline() {
                 style={{ transform: `translateY(${(i % 3) * 18}px)` }}
               >
                 <img
-                  src={m.url}
+                  src={m}
                   alt={`A memory of us, number ${i + 1}`}
                   loading="lazy"
                   className="aspect-[4/3] w-full rounded-[1.6rem] object-cover"
