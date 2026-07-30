@@ -3,15 +3,15 @@ import { AnimatePresence, motion } from "motion/react";
 import { PhotoFrame } from "./PhotoFrame";
 import { SectionHeading } from "./SectionHeading";
 import { Sparkle } from "./Sparkle";
-import her1 from "@/assets/her-1.jpg.asset.json";
-import her2 from "@/assets/her-2.jpg.asset.json";
-import her3 from "@/assets/her-3.jpg.asset.json";
-import her4 from "@/assets/her-4.jpg.asset.json";
-import her5 from "@/assets/her-5.jpg.asset.json";
-import her6 from "@/assets/her-6.jpg.asset.json";
-import her7 from "@/assets/her-7.jpg.asset.json";
+import her1 from "@/assets/her1.jpg";
+import her2 from "@/assets/her2.jpg";
+import her3 from "@/assets/her3.jpg";
+import her4 from "@/assets/her4.jpg";
+import her5 from "@/assets/her5.jpg";
+import her6 from "@/assets/her6.jpg";
+import her7 from "@/assets/her7.jpg";
 
-const PHOTOS = [her1, her2, her3, her4, her5, her6, her7].map((a) => a.url);
+const PHOTOS = [her1, her2, her3];
 
 const OPENINGS = [
   { initial: { scale: 0.2, rotate: -12, opacity: 0, filter: "blur(14px)" } },
