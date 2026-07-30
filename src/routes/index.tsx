@@ -14,9 +14,9 @@ import { Sudoku } from "@/components/cosmic/Sudoku";
 import { FinalLetter } from "@/components/cosmic/FinalLetter";
 
 
-const TITLE = "Eight Months — A Universe For You";
+const TITLE = "My star";
 const DESCRIPTION =
-  "A quiet, cinematic monthsary letter written in starlight: memories, letters, coupons and one star that isn't like the others.";
+  "Billions of them, but God led me to you";
 
 export const Route = createFileRoute("/")({
   head: () => ({
